@@ -530,31 +530,6 @@ body::before{background:#0a0a0a}
 .luces circle:nth-of-type(3n){animation-delay:.8s} .luces circle:nth-of-type(3n+1){animation-delay:1.6s}
 @keyframes titila{0%,100%{opacity:1}50%{opacity:.35}}
 
-/* banner de promociones de temporada */
-.promos{padding-block:44px 8px}
-.promos__cab{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px}
-.promos__cab h2{font-size:clamp(28px,4.4vw,42px)}
-.promos__nav{display:flex;gap:8px}
-.promos__nav button{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.22);background:transparent;color:var(--tinta);font-size:20px;cursor:pointer}
-.promos__nav button:hover{border-color:var(--amarillo);color:var(--amarillo)}
-.promos__pista{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--radio-l);gap:16px}
-.promos__pista::-webkit-scrollbar{display:none}
-.promo{scroll-snap-align:start;position:relative;border-radius:var(--radio-l);overflow:hidden;min-width:0;border:1px solid rgba(255,255,255,.1);background:#141414}
-.promo a{display:block;color:inherit;text-decoration:none}
-.promo img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover}
-@media (max-width:640px){.promo img{aspect-ratio:4/5}}
-.promo--base{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:20px;padding:clamp(24px,4vw,44px);min-height:260px;background:radial-gradient(80% 120% at 100% 0%,rgba(30,158,42,.35),transparent 60%),radial-gradient(70% 120% at 0% 100%,rgba(232,20,27,.35),transparent 60%),#121212}
-.promo--base .eyebrow{color:var(--amarillo)}
-.promo--base h3{font-size:clamp(30px,5vw,54px);line-height:1;margin:8px 0 12px}
-.promo--base h3 em{font-style:normal;color:var(--amarillo)}
-.promo--base p{color:var(--tinta-suave);font-size:16px;max-width:42ch;margin-bottom:18px}
-.promo--base .arte{justify-self:center;width:min(220px,100%)}
-@media (max-width:640px){.promo--base{grid-template-columns:1fr;text-align:left}.promo--base .arte{display:none}}
-.promos__puntos{display:flex;justify-content:center;gap:8px;margin-top:14px}
-.promos__puntos button{width:9px;height:9px;padding:0;border-radius:999px;border:0;background:#3a3a3a;cursor:pointer;transition:width .25s ease,background .25s ease}
-.promos__puntos button[aria-current="true"]{width:26px;background:var(--amarillo)}
-.promos__puntos:has(button:only-child){display:none}
-
 /* móvil: menos apretado */
 @media (max-width:640px){
   .hero .wrap{padding-block:28px 20px;gap:8px}
@@ -578,8 +553,6 @@ body::before{background:#0a0a0a}
   .vin__cab h3{font-size:26px}
   .vin__precio{font-size:34px}
   .tarjeta-dato{padding:22px}
-  .promos{padding-block:32px 0}
-  .promos__nav{display:none}
   .wa-flot{width:52px;height:52px}
 }
 @media (prefers-reduced-motion:reduce){.nieve{display:none}}
@@ -794,20 +767,6 @@ body.con-barra .tito{bottom:calc(136px + env(safe-area-inset-bottom,0px))}
     </div>
   </section>
 
-  <section class="promos" id="promos" aria-labelledby="promos-t">
-    <div class="wrap">
-      <div class="promos__cab">
-        <div>
-          <p class="eyebrow" style="color:var(--amarillo)">Promociones de temporada</p>
-          <h2 id="promos-t">Estrena color esta Navidad</h2>
-        </div>
-        <div class="promos__nav" id="promos-nav"><button type="button" id="promo-ant" aria-label="Promoción anterior">‹</button><button type="button" id="promo-sig" aria-label="Promoción siguiente">›</button></div>
-      </div>
-      <div class="promos__pista" id="promos-pista"></div>
-      <div class="promos__puntos" id="promos-puntos"></div>
-    </div>
-  </section>
-
   <section class="sec sec--hundida" id="colores">
     <div class="wrap">
       <div class="sec__cab">
@@ -950,7 +909,7 @@ body.con-barra .tito{bottom:calc(136px + env(safe-area-inset-bottom,0px))}
       <header class="doc__cab">
         <p class="eyebrow">Documento legal</p>
         <h1>Política de Tratamiento de Datos Personales</h1>
-        <p class="doc__meta">Vigente desde el 12 de noviembre de 2026 · Última actualización: 25 de noviembre de 2026</p>
+        <p class="doc__meta">Vigente desde el 12 de noviembre de 2026 · Última actualización: 14 de diciembre de 2026</p>
       </header>
 
       <aside class="doc__aviso" aria-labelledby="aviso-priv-t">
@@ -1138,7 +1097,7 @@ body.con-barra .tito{bottom:calc(136px + env(safe-area-inset-bottom,0px))}
       <header class="doc__cab">
         <p class="eyebrow">Documento legal</p>
         <h1>Términos y Condiciones</h1>
-        <p class="doc__meta">Vigentes desde el 12 de noviembre de 2026 · Última actualización: 26 de noviembre de 2026</p>
+        <p class="doc__meta">Vigentes desde el 12 de noviembre de 2026 · Última actualización: 14 de diciembre de 2026</p>
       </header>
 
       <nav class="doc__indice" aria-label="Contenido">
@@ -1305,7 +1264,7 @@ body.con-barra .tito{bottom:calc(136px + env(safe-area-inset-bottom,0px))}
       <header class="doc__cab">
         <p class="eyebrow">Documento legal</p>
         <h1>Política de Cookies</h1>
-        <p class="doc__meta">Vigente desde el 12 de noviembre de 2026 · Última actualización: 12 de noviembre de 2026</p>
+        <p class="doc__meta">Vigente desde el 12 de noviembre de 2026 · Última actualización: 14 de diciembre de 2026</p>
       </header>
 
       <section id="c-1">
@@ -2170,7 +2129,7 @@ body.con-barra .tito{bottom:calc(136px + env(safe-area-inset-bottom,0px))}
 
   /* ---------- Páginas legales y aviso de cookies ---------- */
   (function(){
-    var CORREO = ''; // correo de soporte para solicitudes de datos (ej. soporte@acrilmastik.com)
+    var CORREO = 'garzonjuanjose32@gmail.com'; // correo de soporte para solicitudes de datos (dueño, dic 2026)
     document.querySelectorAll('[data-correo]').forEach(function(el){
       if (!CORREO) { el.remove(); return; }
       el.querySelectorAll('.correo-link').forEach(function(a){ a.textContent = CORREO; a.href = 'mailto:' + CORREO; });
@@ -2216,44 +2175,10 @@ body.con-barra .tito{bottom:calc(136px + env(safe-area-inset-bottom,0px))}
 </script>
 
 <script>
-/* ===== Navidad 2026: promociones, luces y nieve ===== */
+/* ===== Navidad 2026: Tito, luces y nieve (el banner de promociones se quitó, dic 2026) ===== */
 (function(){
   var WA = '573150643059';
   function waLink(msg){ return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg); }
-
-  /* PROMOCIONES DE TEMPORADA
-     Para agregar una promo, copia una línea así (la imagen puede ser una ruta como 'promos/navidad-1.jpg'):
-     { img: 'promos/navidad-1.jpg', alt: 'Qué dice la imagen', wa: 'Hola Acrilmastik, quiero la promo de ...' },
-     Si la lista está vacía, la sección de promociones no aparece. */
-  var PROMOS = [];
-
-  var pista = document.getElementById('promos-pista'), puntos = document.getElementById('promos-puntos');
-  if (pista) {
-    var balde = document.querySelector('.familia .f-c1');
-    if (!PROMOS.length) {
-      /* sin promos: la sección no se muestra (el dueño quitó el banner genérico, nov 2026) */
-      document.getElementById('promos').style.display = 'none';
-    } else {
-      PROMOS.forEach(function(p){
-        var a = document.createElement('article'); a.className = 'promo';
-        a.innerHTML = '<a href="' + waLink(p.wa || 'Hola Acrilmastik, quiero la promoción de Navidad.') + '" target="_blank" rel="noopener"><img loading="lazy" src="' + p.img + '" alt="' + (p.alt || 'Promoción de Navidad').replace(/"/g, '&quot;') + '"></a>';
-        pista.appendChild(a);
-      });
-    }
-    var slides = pista.children, actual = 0, timer;
-    for (var i = 0; i < slides.length; i++) (function(i){
-      var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Ver promoción ' + (i + 1));
-      b.onclick = function(){ ir(i); reiniciar(); }; puntos.appendChild(b);
-    })(i);
-    function marcar(){ [].forEach.call(puntos.children, function(b, j){ b.setAttribute('aria-current', j === actual ? 'true' : 'false'); }); }
-    function ir(i){ actual = (i + slides.length) % slides.length; pista.scrollTo({ left: slides[actual].offsetLeft - pista.offsetLeft, behavior: 'smooth' }); marcar(); }
-    pista.addEventListener('scroll', function(){ var w = pista.clientWidth; if (w) { actual = Math.round(pista.scrollLeft / (w + 16)); marcar(); } }, { passive: true });
-    function reiniciar(){ clearInterval(timer); if (slides.length > 1) timer = setInterval(function(){ ir(actual + 1); }, 6000); }
-    document.getElementById('promo-ant').onclick = function(){ ir(actual - 1); reiniciar(); };
-    document.getElementById('promo-sig').onclick = function(){ ir(actual + 1); reiniciar(); };
-    if (slides.length < 2) document.getElementById('promos-nav').style.display = 'none';
-    marcar(); reiniciar();
-  }
 
   /* Tito el tucán: asesor junto al botón de WhatsApp y reacciones del carrito */
   var tImg = document.getElementById('tito-img'), tGlobo = document.getElementById('tito-globo'),
